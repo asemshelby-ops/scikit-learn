@@ -463,7 +463,6 @@ class SkewedChi2Sampler(
     Nystroem : Approximate a kernel map using a subset of the training data.
     RBFSampler : Approximate an RBF kernel feature map using random Fourier
         features.
-    SkewedChi2Sampler : Approximate feature map for "skewed chi-squared" kernel.
     sklearn.metrics.pairwise.chi2_kernel : The exact chi squared kernel.
     sklearn.metrics.pairwise.kernel_metrics : List of built-in kernels.
 

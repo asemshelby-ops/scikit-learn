@@ -330,7 +330,7 @@ def lars_path_gram(
         This option is only allowed with method 'lasso'. Note that the model
         coefficients will not converge to the ordinary-least-squares solution
         for small values of alpha. Only coefficients up to the smallest alpha
-        value (`alphas_[alphas_ > 0.].min()` when `fit_path=True`) reached by
+        value (`alphas_[alphas_ > 0.].min()` when `return_path=True`) reached by
         the stepwise Lars-Lasso algorithm are typically in congruence with the
         solution of the coordinate descent lasso_path function.
 
@@ -354,7 +354,7 @@ def lars_path_gram(
 
     See Also
     --------
-    lars_path_gram : Compute LARS path.
+    lars_path : Compute LARS path.
     lasso_path : Compute Lasso path with coordinate descent.
     LassoLars : Lasso model fit with Least Angle Regression a.k.a. Lars.
     Lars : Least Angle Regression model a.k.a. LAR.
